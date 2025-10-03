@@ -1,0 +1,33 @@
+<html>
+
+
+<head>
+    <title>Ẩm thực Việt</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+
+
+<body>
+    <h1>🍲 Ẩm thực Việt </h1>
+
+
+    <form method="get">
+        <input type="text" name="q" value="{{ q }}" placeholder="Tìm món ăn...">
+        <button type="submit">Tìm</button>
+    </form>
+
+
+    <a href="/add">➕ Tạo bài viết </a>
+
+
+    <ul>
+        {% for food in foods %}
+        <li>
+            <a href="/food/{{ food[0] }}"><b>{{ food[1] }}</b></a>
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+
+
+</html>

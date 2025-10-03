@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #fafafa;
+}
+
+
+h1 {
+    color: #d35400;
+}
+
+
+a {
+    text-decoration: none;
+    color: #2980b9;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+li {
+    padding: 8px;
+    margin: 5px 0;
+    background: #fff3e0;
+    border-radius: 5px;
+}
+
+
+.text-input {
+    width: 100%;
+}
+
+
+.text-input input {
+    width: 100%;
+    font-size: 18px;
+}
+
+
+.text-input textarea {
+    width: 100%;
+    height: 50%;
+    font-size: 18px;
+}
+
+
+.accept-button {
+    display: block;
+    text-align: right;
+}
+
+
+.desc {
+    white-space: pre-line;
+}
